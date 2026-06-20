@@ -1,0 +1,6 @@
+pyTelegramBotAPI==4.14.0
+python-dotenv==1.0.0
+supabase==2.3.4
+yt-dlp==2024.1.1
+openai-whisper==20231117
+requests==2.31.0
